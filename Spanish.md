@@ -1,0 +1,1 @@
+It's the Spanish version of the wiki
