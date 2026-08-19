@@ -1,1 +1,1 @@
-It's thè French version of the wiki
+It's the French version of the wiki
