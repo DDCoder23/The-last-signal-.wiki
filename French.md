@@ -1,0 +1,1 @@
+It's thè French version of the wiki
