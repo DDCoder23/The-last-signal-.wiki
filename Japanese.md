@@ -1,0 +1,1 @@
+It's the Japanese version of the wiki
