@@ -1,1 +1,3 @@
-This page is for English wiki
+## Documentation
+
+- [Architecture](English-Architecture)
