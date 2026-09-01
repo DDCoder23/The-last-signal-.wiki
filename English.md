@@ -1,3 +1,1 @@
-## Documentation
-
-- [Architecture](English-Architecture)
+It's the english version
