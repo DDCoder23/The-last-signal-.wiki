@@ -1,2 +1,2 @@
 ## Documentation
-- [Architecture](English Architecture)
+- [Architecture](English-Architecture)
