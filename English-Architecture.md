@@ -2,7 +2,7 @@
 
 This page provides a high-level overview of the current architecture of **The Last Signal**.
 
-The detailed technical specifications are maintained in the [`[docs/](https://github.com/DDCoder23/The-last-signal-/tree/main/docs)`](https://github.com/DDCoder23/The-last-signal-/tree/main/docs_ENG) directory, particularly the Technical Design Documentation.
+The detailed technical specifications are maintained in the [`[docs_ENG/](https://github.com/DDCoder23/The-last-signal-/tree/main/docs)`](https://github.com/DDCoder23/The-last-signal-/tree/main/docs_ENG) directory, particularly the Technical Design Documentation.
 
 ## Overview
 
@@ -141,9 +141,9 @@ Their presence in the source tree does not mean that the corresponding systems a
 
 For detailed technical information, see:
 
-* [[Technical Documentation](https://github.com/DDCoder23/The-last-signal-/tree/main/docs/tdd)](https://github.com/DDCoder23/The-last-signal-/tree/main/docs/tdd)
-* [[Architecture Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/ARCHITECTURE.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/ARCHITECTURE.md)
-* [[Network Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/NETWORK.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/NETWORK.md)
-* [[Database Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/DATABASE.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/DATABASE.md)
+* [[Technical Documentation](https://github.com/DDCoder23/The-last-signal-/tree/main/docs_ENG/tdd)](https://github.com/DDCoder23/The-last-signal-/tree/main/docs_ENG/tdd)
+* [[Architecture Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/ARCHITECTURE_ENG.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/ARCHITECTURE_ENG.md)
+* [[Network Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/NETWORK_ENG.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/NETWORK_ENG.md)
+* [[Database Documentation](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/DATABASE_ENG.md)](https://github.com/DDCoder23/The-last-signal-/blob/main/docs/DATABASE_ENG.md)
 
 For contribution opportunities, see the project's [[GitHub Issues](https://github.com/DDCoder23/The-last-signal-/issues)](https://github.com/DDCoder23/The-last-signal-/issues).
