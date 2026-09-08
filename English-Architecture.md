@@ -2,7 +2,7 @@
 
 This page provides a high-level overview of the current architecture of **The Last Signal**.
 
-The detailed technical specifications are maintained in the [`[docs/](https://github.com/DDCoder23/The-last-signal-/tree/main/docs)`](https://github.com/DDCoder23/The-last-signal-/tree/main/docs) directory, particularly the Technical Design Documentation.
+The detailed technical specifications are maintained in the [`[docs/](https://github.com/DDCoder23/The-last-signal-/tree/main/docs)`](https://github.com/DDCoder23/The-last-signal-/tree/main/docs_ENG) directory, particularly the Technical Design Documentation.
 
 ## Overview
 
